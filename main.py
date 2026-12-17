@@ -24,7 +24,7 @@ import makefun_bars
 UNIVERSE = ("FARTCOIN", "JITOSOL", "POPCAT", "RAY", "SOL", "WETH", "WIF")
 CORE = ("SOL", "JITOSOL", "WETH")
 MAX_WEIGHT = 0.25
-REBALANCE_EVERY = 12  # slowed from 8: dev grade showed fee churn dominating
+REBALANCE_EVERY = 6  # revised: 12-bar dev grade was far worse, 6 reacts faster
 FIRST_REBALANCE = 4
 TOP_N = 3
 MIN_SCORE = 0.002
