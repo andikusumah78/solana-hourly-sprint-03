@@ -14,8 +14,8 @@ The core-and-rotate bot opened with a fixed SOL/JITOSOL/WETH core at
 four names, with a 4% trailing stop. The polar-night bot rebalanced
 every 6 bars on volatility-damped 18-bar returns into three names
 with a 6% stop. This revision drops the fixed core, slows the
-rotation to every 12 bars (revised from 8 after the dev grade
-showed fees dominating the result), caps the book at three names, and scores
+rotation to every 8 bars (6- and 12-bar variants graded worse
+on the dev set, so 8 stays), caps the book at three names, and scores
 trend structure instead of raw return alone (below). The stop sits
 between the two earlier ones at 5%, with a shorter 10-bar cooldown.
 
@@ -37,7 +37,7 @@ the jumpest tape.
 
 ## Portfolio
 
-Rebalances run at bars 4, 16, 28, … (every 12 bars). Names scoring
+Rebalances run at bars 4, 12, 20, … (every 8 bars). Names scoring
 above +0.2% are ranked; the top three become targets, weighted by
 score and capped at 25% of equity each (8% floor). Total exposure
 scales with the best score: 35% for a weak tape, 55%, 75%, then 90%
