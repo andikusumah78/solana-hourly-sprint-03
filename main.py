@@ -9,7 +9,7 @@ Revision notes (vs the earlier core-and-rotate and polar-night bots):
 no fixed core book, no 12/6-bar momentum-only ranking. This version
 scores trend (6/18 EMA spread), 10-bar momentum and 16-bar breakout
 proximity together, penalises hourly volatility, rebalances every
-8 bars into at most three names, tops up underweight targets on
+12 bars into at most three names, tops up underweight targets on
 intervening bars when cash is idle, and uses a 5% trailing stop with
 a 10-bar cooldown.
 """
@@ -24,7 +24,7 @@ import makefun_bars
 UNIVERSE = ("FARTCOIN", "JITOSOL", "POPCAT", "RAY", "SOL", "WETH", "WIF")
 CORE = ("SOL", "JITOSOL", "WETH")
 MAX_WEIGHT = 0.25
-REBALANCE_EVERY = 8
+REBALANCE_EVERY = 12  # slowed from 8: dev grade showed fee churn dominating
 FIRST_REBALANCE = 4
 TOP_N = 3
 MIN_SCORE = 0.002
